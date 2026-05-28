@@ -1,0 +1,27 @@
+# Create tasks
+python app.py add "Build API" -d "Design REST endpoints" -p high -t backend api --due 2025-08-01
+python app.py add "Write tests" -p critical -t testing
+python app.py add "Fix login bug" -p high -t bug auth
+
+# List
+python app.py list
+python app.py list -s todo -p high
+
+# Search
+python app.py search "bug"
+
+# Update
+python app.py update 1 --add-tags urgent
+python app.py done 2
+python app.py archive 3
+
+# Stats
+python app.py stats
+
+# Export / Import
+python app.py export -f json
+python app.py export -f csv -s done
+python app.py import exports/tasks_export_20250715_120000.json
+
+# Delete
+python app.py delete 3
